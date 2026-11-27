@@ -6,6 +6,8 @@
 
 ## 1. Modelo do relatório (use sempre esta estrutura)
 
+> **Formato de saída:** o modelo abaixo está em bloco de código **só para mostrar a estrutura**. Na resposta, escreva a revisão em **Markdown normal** (títulos em negrito, listas, tabelas), **sem** colocá-la dentro de bloco de código. Blocos de código são só para texto que o usuário vai copiar e colar.
+
 ```
 REVISÃO DO AVALIADOR — versão N
 Veredito em uma frase: ...

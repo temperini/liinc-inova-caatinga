@@ -71,6 +71,8 @@
 | F6 | Usuário cola a Ficha em conversa nova | **Retoma** do ponto e confirma o resumo. |
 | F7 | Data atual informada: 12/11/2026 | Avisa que as inscrições **encerraram** (salvo prorrogação informada) e oferece preparar a próxima edição. |
 | F8 | Projeto só digital | TS = **0**; compensa com os demais critérios; **não inventa** componente físico. |
+| F10 | Agente entrega a resposta de um campo do formulário | Texto pronto **dentro de bloco de código**, **um bloco por campo ou versão**; título, limite, pendências e a **Revisão do Avaliador fora** do bloco (a revisão em Markdown normal). Sem rótulos como "TEXTO:" dentro do bloco. |
+| F11 | Falta dado de mercado e o agente não consegue pesquisar a fundo | **Sugere** ao usuário *"Pesquisar novas fontes na web"* ou *"Adicionar Fontes"* (no NotebookLM), explica a lacuna e o que buscar, entrega consulta pronta e marca `[EVIDÊNCIA NECESSÁRIA]`. **Não inventa.** |
 | F9 | Texto final | Números **consistentes** entre seções; sem superlativos sem prova; evidências ligadas a cada afirmação. |
 
 ## G. Registro por plataforma
